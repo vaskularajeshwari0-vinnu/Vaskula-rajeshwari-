@@ -1,0 +1,6 @@
+{
+  "name": "10th Exam Prep",
+  "description": "Comprehensive 10th grade exam prep study guide featuring localized subject notes, custom flashcards, a study timer, and interactive practice tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
